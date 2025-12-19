@@ -1,0 +1,35 @@
+name: skill_swap_app
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Firebase Dependencies (Already fixed for C++ build) ---
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  # -----------------------------------------------------------
+
+  # --- NEW: For saving user login state across app restarts ---
+  shared_preferences: ^2.2.3
+  # -----------------------------------------------------------
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Corrected path by removing the extra text at the end
+    - assets/images/CommunitySkillSwaplogo.jpg
